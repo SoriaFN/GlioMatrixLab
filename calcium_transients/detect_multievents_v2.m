@@ -15,7 +15,7 @@
 %   2 = 2 ROIs active within the window
 %   3 = 3 ROIs active, etc.
 %
-% Federico Soria lab — calcium imaging analysis
+% Federico N. Soria (2026)
 
 clear; clc;
 
