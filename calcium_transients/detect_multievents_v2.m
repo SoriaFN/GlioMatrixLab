@@ -16,7 +16,7 @@
 %   3 = 3 ROIs active, etc.
 %
 % Federico N. Soria (2026)
-&(code optimized with ClaudeAI Opus 4.8)
+%(code optimized with ClaudeAI Opus 4.8)
 
 clear; clc;
 
