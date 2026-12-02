@@ -4,7 +4,6 @@
 # from the global increase in total events?
 #
 # Federico Soria — Achucarro Basque Center for Neuroscience
-# https://github.com/[your-repo]
 #
 # ──────────────────────────────────────────────────────────────────────────────
 #
